@@ -51,7 +51,7 @@ Created using the VirtualBox New Virtual Machine wizard:
 
 ### 5. Network Configuration
 
-- Adapter 1: [NAT / Bridged Adapter — specify which one was used]
+- Adapter 1: [NAT was used]
 - Verified the IP address using `ip a`, also visible on the login screen (e.g., enp0s3 - 10.0.2.15)
 
 ### 6. Verification
@@ -80,7 +80,7 @@ Created using the VirtualBox New Virtual Machine wizard:
 - **RAM:** 2048 MB
 - **CPU:** 2 Cores
 - **Storage:** 30 GB (VDI, Dynamically Allocated)
-- **Network:** [NAT/Bridged]
+- **Network:** [NAT]
 - **Username:** adminuser
 
 ---
