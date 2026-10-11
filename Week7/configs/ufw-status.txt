@@ -1,0 +1,13 @@
+Status: active
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW       Anywhere
+53/tcp                     ALLOW       Anywhere
+80/tcp                     ALLOW       Anywhere
+53/udp                     ALLOW       Anywhere
+21                         ALLOW       192.168.1.0/24
+22/tcp (v6)                ALLOW       Anywhere (v6)
+53/tcp (v6)                ALLOW       Anywhere (v6)
+80/tcp (v6)                ALLOW       Anywhere (v6)
+53/udp (v6)                ALLOW       Anywhere (v6)

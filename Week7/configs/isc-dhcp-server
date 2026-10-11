@@ -1,0 +1,3 @@
+# Excerpt: setting changed in /etc/default/isc-dhcp-server
+INTERFACESv4="enp0s3"
+INTERFACESv6=""
